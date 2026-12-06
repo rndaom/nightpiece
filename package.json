@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.11",
     "@types/three": "^0.187.0",
     "@types/ws": "^8.18.2",
     "puppeteer-core": "^25.17.0",
