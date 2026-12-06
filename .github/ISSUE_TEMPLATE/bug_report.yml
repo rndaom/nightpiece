@@ -1,0 +1,28 @@
+name: Bug report
+description: Report something broken in Nightpiece
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can this be reproduced?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, OS, and mode (online, vs computer, local, or lesson).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console output or screenshots
+      description: Any browser console errors or screenshots, if helpful.

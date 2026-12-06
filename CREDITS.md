@@ -10,9 +10,9 @@ Every third-party source used by this project, with its licence. Update this fil
 |---|---|---|---|
 | three.js | 0.187.0 | MIT | <https://github.com/mrdoob/three.js> |
 | chess.js | 1.4.0 | BSD-2-Clause | <https://github.com/jhlywa/chess.js> |
-| Preact | 11.2.0 | MIT | <https://github.com/preactjs/preact> |
+| Preact | 11.3.0 | MIT | <https://github.com/preactjs/preact> |
 | @preact/signals | 2.11.4 | MIT | <https://github.com/preactjs/signals> |
-| ws | 8.22.2 | MIT | <https://github.com/websockets/ws>. Used by the game's server only |
+| ws | 8.23.1 | MIT | <https://github.com/websockets/ws>. Used by the game's server only |
 | tsx | 4.23.15 | MIT | <https://github.com/privatenumber/tsx>. Runs the game's server; not sent to players |
 
 ### The chess engine
@@ -28,7 +28,7 @@ The computer opponent and the judging of moves use **Stockfish 19**, in the WebA
 
 ### Typefaces
 
-The game bundles four, through the Fontsource packages (version 5.3.0):
+The game bundles four, through the Fontsource packages (version 5.3.1):
 
 | Typeface | Used for | Authors | Licence | Source |
 |---|---|---|---|---|
@@ -126,8 +126,8 @@ All of the recordings are dedicated to the public domain under **CC0 1.0**, whic
 
 | Tool | Version | Licence |
 |---|---|---|
-| Vite | 8.3.7 | MIT |
-| Vitest | 5.1.0 | MIT |
+| Vite | 8.4.1 | MIT |
+| Vitest | 5.1.2 | MIT |
 | TypeScript | 7.0.2 | Apache-2.0 |
 | @preact/preset-vite | 2.10.6 | MIT |
 | @types/three | 0.187.0 | MIT |

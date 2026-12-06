@@ -26,7 +26,7 @@ What was looked at: all 1,144 overview frames, as contact sheets. From the dense
 
 The sourced facts used below were re-read at their sources after the research pass: the stylesheet colours, font roles and textures, Valve's release post and update-site text, the wiki pages, the patch notes and their one quoted line, the Steam discussion and the press descriptions.
 
-**The frames are third-party footage.** They are kept on the author's disk under `docs/reference/frames/` for study, are not in the repository, and never ship with the game; this document refers to them by their ids (`R01` and so on, see section 12). `python tools/reference/build_reference.py all` rebuilds them from the video, and `python tools/reference/sample_palette.py` re-measures the palette.
+**The frames are third-party footage.** They are kept on the author's disk under `docs/reference/frames/` for study, are not in the repository, and never ship with the game; this document refers to them by their ids (`R01` and so on, see section 12). The local development scripts (`tools/reference/build_reference.py` and `tools/reference/sample_palette.py`) used to extract them and measure the palette are likewise kept outside the public repository.
 
 **Two limits on this study.** First, the study cannot judge sound: the video's soundtrack is narration over music (spectrograms of four ability moments show one dense continuous mix, with no isolated effect sounds to read). The sound section therefore rests on written sources and on design intent. Second, Valve has published no art bible, no artist commentary and no concept art for this hero, so "why" is inferred from "what".
 
