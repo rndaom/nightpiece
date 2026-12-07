@@ -131,9 +131,9 @@ All of the recordings are dedicated to the public domain under **CC0 1.0**, whic
 | TypeScript | 7.0.2 | Apache-2.0 |
 | @preact/preset-vite | 2.10.6 | MIT |
 | @types/three | 0.187.0 | MIT |
-| @types/node | 24.19.2 | MIT |
+| @types/node | 26.6.11 | MIT |
 | @types/ws | 8.18.2 | MIT |
-| puppeteer-core | 25.17.0 | Apache-2.0. Drives a Chromium already on the machine so that the game can be looked at without a window (`tools/dev/look.mjs`); it downloads no browser |
+| puppeteer-core | 26.0.0 | Apache-2.0. Drives a Chromium already on the machine so that the game can be looked at without a window (`tools/dev/look.mjs`); it downloads no browser |
 | Blender | 5.2.3 LTS | GPL-3.0-or-later. Used to build and bake the assets; its output is not covered by the GPL |
 | NumPy, SciPy | 2.5.4, 1.18.1 | BSD-3-Clause. The sound builder (`assets/src/sound/`) |
 | python-soundfile (libsndfile) | 0.14.0 | BSD-3-Clause (LGPL-2.1 for libsndfile). Reads the recordings and writes the FLAC files |
