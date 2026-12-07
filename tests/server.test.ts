@@ -879,7 +879,7 @@ describe('the server', () => {
         const socket = net.connect(running.port, '127.0.0.1', () =>
           socket.write(`${method} /engine/big.wasm HTTP/1.1\r\nHost: 127.0.0.1\r\nConnection: close\r\n${accepts === null ? '' : `Accept-Encoding: ${accepts}\r\n`}\r\n`),
         );
-        socket.on('data', (chunk) => chunks.push(chunk));
+        socket.on('data', (chunk) => chunks.push(typeof chunk === 'string' ? Buffer.from(chunk) : chunk));
         socket.once('error', reject);
         socket.once('close', () => {
           const all = Buffer.concat(chunks);
