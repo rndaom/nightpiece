@@ -41,18 +41,18 @@
     "chess.js": "^1.4.0",
     "preact": "^11.3.0",
     "stockfish": "^19.0.2",
-    "three": "^0.187.0",
+    "three": "^0.188.0",
     "tsx": "^4.23.16",
-    "ws": "^8.23.3"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.12",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@types/ws": "^8.18.2",
     "puppeteer-core": "^26.3.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   },
   "overrides": {
